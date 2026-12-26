@@ -1,0 +1,8 @@
+spring:
+  application:
+    name: welcome #so that config server will read the welcome.yml property file. If the name is greet, then it will read the greet.yml property file.
+  config:
+    import: optional:configserver:http://localhost:9093 #to configure the config server url
+    
+server:
+  port: 9094
