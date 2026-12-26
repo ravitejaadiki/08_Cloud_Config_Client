@@ -6,3 +6,9 @@ spring:
     
 server:
   port: 9094
+  
+management:
+  endpoints:
+    web:
+      exposure:
+        include: refresh #to which application we want to reload the properties, in that application we need to configure RefreshScope annotation and this refresh actuator endpoint. This is the POST method endpoint. URL: "http://localhost:9094/actuator/refresh"
